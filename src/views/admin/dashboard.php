@@ -1,0 +1,1 @@
+<!doctype html><meta charset="utf-8"><link rel="stylesheet" href="/public/assets/css/admin.css"><aside><?php foreach($modules as $k=>$m)echo '<a href="/admin/'.$k.'">'.Security::e($m['title']).'</a>';?><a href="/admin/logout">Выход</a></aside><main><h1>Dashboard</h1><div class="grid"><?php foreach($stats as $k=>$v)echo '<b>'.$k.'<span>'.$v.'</span></b>';?></div></main>

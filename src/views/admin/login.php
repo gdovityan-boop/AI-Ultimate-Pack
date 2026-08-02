@@ -1,0 +1,1 @@
+<!doctype html><meta charset="utf-8"><link rel="stylesheet" href="/public/assets/css/admin.css"><main class="login"><form method="post"><h1>Вход в CMS</h1><?=Security::csrf()?><input name="email" placeholder="Email"><input name="password" type="password" placeholder="Пароль"><button>Войти</button><?php foreach($flash as $f)echo '<p>'.$f.'</p>';?></form></main>
